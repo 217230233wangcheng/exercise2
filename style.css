@@ -1,0 +1,166 @@
+/* ===== 全局样式 & 盒模型 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fef7e0;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* ===== 容器响应式 ===== */
+header, main, footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== 标题样式 ===== */
+h1 {
+    color: #d94f30;
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #f4a261;
+    border-left: 6px solid #f4a261;
+    padding-left: 15px;
+    margin: 30px 0 15px;
+}
+
+h3 {
+    color: #2a9d8f;
+    margin: 10px 0;
+}
+
+/* ===== 图片响应式 ===== */
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+/* ===== 角色表格 - 改用 Flex 响应式 ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 20px;
+    vertical-align: top;
+    text-align: center;
+}
+
+/* 平板响应 */
+@media (max-width: 768px) {
+    table, tbody, tr, td {
+        display: block;
+        width: 100%;
+    }
+    td {
+        margin-bottom: 20px;
+        border-bottom: 1px solid #ddd;
+    }
+}
+
+/* 手机响应 */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* ===== 表单样式 ===== */
+fieldset {
+    border: 2px solid #f4a261;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #fff7e8;
+}
+
+legend {
+    font-weight: bold;
+    color: #d94f30;
+    padding: 0 10px;
+}
+
+input, textarea, button {
+    font-family: inherit;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+}
+
+button {
+    background-color: #2a9d8f;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #21867a;
+}
+
+/* ===== details / summary 样式 ===== */
+details {
+    background-color: #fff0d6;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+summary {
+    font-weight: bold;
+    color: #d94f30;
+    cursor: pointer;
+}
+
+/* ===== 页脚 ===== */
+footer {
+    text-align: center;
+    background-color: #e9c46a;
+    border-radius: 20px;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+a {
+    color: #2a9d8f;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== 伪类示例 (hover效果) ===== */
+td img:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+
+/* 响应式布局：小屏时减小内边距 */
+@media (max-width: 768px) {
+    header, main, footer {
+        padding: 10px;
+    }
+}
